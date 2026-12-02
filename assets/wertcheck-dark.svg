@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-label="idealo Wertcheck: Is that furniture surcharge fair?">
+<style>
+.glow{animation:glow 6s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+.arrow{animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+</style>
+<defs>
+<radialGradient id="h" cx="1" cy="0" r="1"><stop offset="0" stop-color="#FF7A1A" stop-opacity="0.32"/><stop offset=".6" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="1" y="1" width="598" height="328" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="600" height="330" fill="#161B22"/>
+<rect class="glow" width="600" height="330" fill="url(#h)"/>
+<rect width="600" height="4" fill="#FF7A1A"/>
+</g>
+<rect x="1" y="1" width="598" height="328" rx="18" fill="none" stroke="#30363D" stroke-width="1.5"/>
+<rect x="32" y="30" width="258" height="26" rx="13" fill="#FF7A1A" fill-opacity="0.16"/>
+<text x="44" y="47.5" font-size="12" font-weight="600" fill="#FF7A1A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" letter-spacing=".6">NOV 2026<tspan fill="#9DA7B3" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" letter-spacing="0">  ·  AI Agents Berlin × idealo</tspan></text>
+<text x="32" y="98" font-size="30" font-weight="700" letter-spacing="-.5" fill="#F0F3F6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">idealo Wertcheck</text>
+<g class="arrow"><text x="546" y="98" font-size="26" fill="#FF7A1A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">→</text></g>
+<text x="32" y="122" font-size="15.5" font-weight="600" fill="#FF7A1A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Is that furniture surcharge fair?</text>
+<text x="32" y="150" font-size="15.5" fill="#9DA7B3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">AI reads a furnished Berlin flat’s listing and</text><text x="32" y="173" font-size="15.5" fill="#9DA7B3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">photos, prices every item through idealo and</text><text x="32" y="196" font-size="15.5" fill="#9DA7B3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">checks the rent surcharge against the 2% rule.</text>
+<line x1="32" y1="222" x2="568" y2="222" stroke="#30363D"/>
+<text x="32" y="252" font-size="24" font-weight="700" fill="#F0F3F6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Web</text><text x="32" y="273" font-size="12.5" fill="#6E7681" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">+ browser extension</text><text x="212" y="252" font-size="24" font-weight="700" fill="#F0F3F6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">idealo</text><text x="212" y="273" font-size="12.5" fill="#6E7681" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">live prices</text><text x="392" y="252" font-size="24" font-weight="700" fill="#F0F3F6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">416</text><text x="392" y="273" font-size="12.5" fill="#6E7681" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">tests</text>
+<rect x="32" y="292" width="61" height="24" rx="12" fill="#21262D" stroke="#30363D"/><text x="41" y="308.5" font-size="12" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Gemini</text><rect x="101.2" y="292" width="90" height="24" rx="12" fill="#21262D" stroke="#30363D"/><text x="110.2" y="308.5" font-size="12" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">idealo MCP</text><rect x="199.2" y="292" width="90" height="24" rx="12" fill="#21262D" stroke="#30363D"/><text x="208.2" y="308.5" font-size="12" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">TypeScript</text>
+</svg>

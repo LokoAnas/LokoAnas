@@ -15,6 +15,10 @@ I build AI systems that take a messy real-world job off someone’s desk: readin
 ## Latest builds
 
 <p align="center">
+  <a href="https://github.com/LokoAnas/manara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/manara-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/manara-light.svg"><img alt="Manara: offline AI help desk for a city blackout" src="assets/manara-dark.svg" width="100%"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/LokoAnas/passport-ready"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/passready-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/passready-light.svg"><img alt="PassReady: EU battery passports from supplier PDFs" src="assets/passready-dark.svg" width="49%"></picture></a>
   <a href="https://github.com/abrarfahim19/atoshi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atoshi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/atoshi-light.svg"><img alt="Atoshi: a private, on-device digital twin for macOS" src="assets/atoshi-dark.svg" width="49%"></picture></a>
 </p>
@@ -25,6 +29,7 @@ I build AI systems that take a messy real-world job off someone’s desk: readin
 
 <p align="center">
   <sub>
+    <a href="https://github.com/LokoAnas/manara">Manara repo</a> ·
     <a href="https://passport-ready-six.vercel.app">PassReady live</a> ·
     <a href="https://github.com/abrarfahim19/atoshi">Atoshi repo</a> ·
     <a href="https://idealo-wertcheck-production.up.railway.app">Wertcheck live</a> ·
@@ -55,7 +60,7 @@ I build AI systems that take a messy real-world job off someone’s desk: readin
 ## Right now
 
 - **Atrya.io:** stablecoin wallet infrastructure and payment rails for AI agents
-- **Hackathons:** four builds since June, from on-chain agent trust to EU battery compliance
+- **Hackathons:** five builds since June, from on-chain agent trust to offline crisis response
 - **M.Sc. AI thesis:** where deep learning meets decentralized systems
 
 <p align="center"><br><i>“I’d rather be early and wrong than late and safe.”</i><br><br></p>
